@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="centrifugo-dotnet.csproj" Id="57c771df-861e-4ee2-8620-cda3682384cc" />
+  <Project Path="src/Centrifugo.Client/Centrifugo.Client.csproj" Id="8f4e2c1a-6b3d-4e9f-9a21-7c5d0e8b4f12" />
+</Solution>
